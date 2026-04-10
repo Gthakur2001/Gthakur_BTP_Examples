@@ -1,0 +1,14 @@
+managed implementation in class zbp_gt_ri_cds_emp unique;
+strict ( 2 );
+
+define behavior for ZGT_RI_CDS_EMP //alias <alias_name>
+persistent table ztb_emp_details
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+ // field ( readonly ) EmpId;
+}

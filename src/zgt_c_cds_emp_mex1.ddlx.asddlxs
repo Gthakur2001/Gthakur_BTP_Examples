@@ -1,0 +1,29 @@
+@Metadata.layer:#CUSTOMER
+annotate entity ZGT_C_CDS_EMP
+    with 
+{
+  @UI.facet: [{
+     
+      position: 10 ,
+      label: 'General Data',
+      type: #IDENTIFICATION_REFERENCE
+     
+  }]
+  
+    @UI.identification: [{ label: 'OEmployee_ID', position: 10  }]
+     @UI.lineItem: [{position: 10, importance: #HIGH , emphasized: true, type: #STANDARD,label: 'Employee_ID' }]
+     EmpId;
+     
+      @UI.identification: [{ label: 'OEmployee_Name', position: 20  }]
+     @UI.lineItem: [{position: 20, importance: #HIGH , emphasized: true, type: #STANDARD,label: 'Employee_Name' }]
+    EmpName;
+    
+     @UI.identification: [{ label: 'OEmployee_city', position: 30  }]
+     @UI.lineItem: [{position: 30, importance: #HIGH , emphasized: true, type: #STANDARD,label: 'Employee_City' }]
+    EmpCity;
+    
+     @UI.identification: [{ label: 'OEmployee_num', position: 40  }]
+     @UI.lineItem: [{position: 40, importance: #HIGH , emphasized: true, type: #STANDARD,label: 'Employee_Num' }]
+    EmpNum;
+    
+}

@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition Emp'
+define service ZGT_C_CDS_EMP_SRV {
+  expose ZGT_C_CDS_EMP as EmployeeDetails;
+}
